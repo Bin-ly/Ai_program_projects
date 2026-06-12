@@ -1,0 +1,20 @@
+[package]
+name = "knowflow-api"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+knowflow-core = { path = "../core" }
+knowflow-repository = { path = "../repository" }
+knowflow-service = { path = "../service" }
+axum.workspace = true
+axum-extra = { version = "0.9", features = ["typed-header"] }
+tower.workspace = true
+tower-http.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+uuid.workspace = true
+chrono.workspace = true
+validator.workspace = true
